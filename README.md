@@ -1,27 +1,33 @@
-# Real-Time Location Tracker (Flutter)
+# Location Tracker App — Flutter
 
-## Overview
-This Flutter application demonstrates real-time location tracking using Google Maps and Geolocator.
-The app automatically updates the user's current location every 10 seconds, animates the camera,
-draws a polyline route, and displays location details in a marker info window.
+A Flutter location-tracking project using Google Maps and Geolocator.
 
-## Features
-- Automatic Google Map camera animation
-- Real-time location updates (every 10 seconds)
-- Polyline route tracking
-- Marker info window with latitude and longitude
-- Clean and professional Flutter code structure
-
-## Packages Used
+## Technology
+- Flutter and Dart
 - google_maps_flutter
 - geolocator
 
-## Setup Instructions
-1. Extract the ZIP file
-2. Open the project in Android Studio or VS Code
-3. Run `flutter pub get`
-4. Add your Google Maps API key in `AndroidManifest.xml`
-5. Run the app on a real Android device
+## Getting Started
+```bash
+git clone https://github.com/nurul-00/Location_Tracker_App.git
+cd Location_Tracker_App
+flutter pub get
+flutter run
+```
 
-## Author
-Md Nurul Islam
+## Platform Configuration
+- Configure a Google Maps API key for each target platform following the official Google Maps Platform instructions.
+- Configure location permissions and usage descriptions for Android and iOS.
+- Test location permissions, denied-permission flows, and device location settings on a physical device.
+
+## Privacy and Safety
+Location data is sensitive. Request permission only when needed, explain why it is used, and avoid storing or sharing location history without clear user consent. Do not commit API keys or secrets.
+
+## Quality Checks
+```bash
+flutter analyze
+flutter test
+```
+
+## Status
+Review the source for exact tracking behavior and whether location is collected only while the app is active. No license is currently specified.
